@@ -31,7 +31,6 @@ public class Demo1 {
         // Student s1 = new Student();
         // s1.name="Shubham";
         // s1.showStudent();
-        
         // s1.name=123;
         // s1.showStudent();
         Student<Integer> k = new Student<>();
